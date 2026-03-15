@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Тест по физике. Оптика (§14-20)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Анимированный фон с формулами -->
+    <div class="background-formulas">
+        <div class="formula formula-1">n = c/v</div>
+        <div class="formula formula-2">d sin θ = mλ</div>
+        <div class="formula formula-3">Δ = n₂d₂ - n₁d₁</div>
+        <div class="formula formula-4">sin α / sin γ = n₂₁</div>
+        <div class="formula formula-5">T = 2π√(LC)</div>
+        <div class="formula formula-6">E = hν</div>
+        <div class="formula formula-7">c = 3·10⁸ м/с</div>
+        <div class="formula formula-8">λ = cT</div>
+        <div class="formula formula-9">F = qvB sin α</div>
+        <div class="formula formula-10">ε = -dΦ/dt</div>
+    </div>
+    
+    <!-- Декоративные оптические элементы -->
+    <div class="optical-elements">
+        <div class="lens lens-1"></div>
+        <div class="lens lens-2"></div>
+        <div class="wave wave-1"></div>
+        <div class="wave wave-2"></div>
+        <div class="wave wave-3"></div>
+        <div class="wave wave-4"></div>
+        <div class="wave wave-5"></div>
+    </div>
+
+    <!-- Основной контейнер -->
+    <div class="container">
+        <h1>📚 Тест по физике. 11 класс</h1>
+        <h2>Глава 3: Оптика (§14-20)</h2>
+        
+        <!-- Вкладки с вариантами -->
+        <div class="tabs">
+            <button class="tab-button active" data-tab="tab1">Вариант 1 🟢</button>
+            <button class="tab-button" data-tab="tab2">Вариант 2 🟡</button>
+            <button class="tab-button" data-tab="tab3">Вариант 3 🔴</button>
+        </div>
+
+        <!-- Содержимое вкладок -->
+        <div id="tab1" class="tab-content active">
+            <h3>Вариант 1 (базовый уровень)</h3>
+            <div class="questions" id="questions-var1"></div>
+        </div>
+
+        <div id="tab2" class="tab-content">
+            <h3>Вариант 2 (средний уровень)</h3>
+            <div class="questions" id="questions-var2"></div>
+        </div>
+
+        <div id="tab3" class="tab-content">
+            <h3>Вариант 3 (продвинутый уровень)</h3>
+            <div class="questions" id="questions-var3"></div>
+        </div>
+
+        <!-- Кнопки действий -->
+        <div class="actions">
+            <button class="check-btn" id="checkBtn">✅ Проверить ответы</button>
+            <button class="reset-btn" id="resetBtn">🔄 Сбросить всё</button>
+        </div>
+
+        <!-- Результат -->
+        <div class="result" id="result"></div>
+        
+        <!-- Подсказка -->
+        <div class="hint">
+            ⚛️ Выберите вариант, отметьте ответы и нажмите "Проверить"
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
